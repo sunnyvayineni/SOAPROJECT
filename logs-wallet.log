@@ -1,0 +1,70 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-11-28T18:59:14.405+05:30  INFO 4442 --- [wallet-service] [           main] c.p.wallet.WalletServiceApplication      : Starting WalletServiceApplication v1.0.0 using Java 17.0.20 with PID 4442 (/Users/sunnynaidu/SOA PROJECT/wallet-service/target/wallet-service-1.0.0.jar started by sunnynaidu in /Users/sunnynaidu/SOA PROJECT)
+2026-11-28T18:59:14.408+05:30  INFO 4442 --- [wallet-service] [           main] c.p.wallet.WalletServiceApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-11-28T18:59:14.824+05:30  INFO 4442 --- [wallet-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-28T18:59:14.894+05:30  INFO 4442 --- [wallet-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 66 ms. Found 2 JPA repository interfaces.
+2026-11-28T18:59:14.977+05:30  INFO 4442 --- [wallet-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=9dddacb6-7e5b-3e22-abb4-7e3d49c97b3d
+2026-11-28T18:59:15.025+05:30  WARN 4442 --- [wallet-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-11-28T18:59:15.026+05:30  WARN 4442 --- [wallet-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-11-28T18:59:15.093+05:30  INFO 4442 --- [wallet-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9082 (http)
+2026-11-28T18:59:15.097+05:30  INFO 4442 --- [wallet-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-28T18:59:15.097+05:30  INFO 4442 --- [wallet-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-11-28T18:59:15.110+05:30  INFO 4442 --- [wallet-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-28T18:59:15.111+05:30  INFO 4442 --- [wallet-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 650 ms
+2026-11-28T18:59:15.164+05:30  INFO 4442 --- [wallet-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-28T18:59:15.193+05:30  INFO 4442 --- [wallet-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-11-28T18:59:15.206+05:30  INFO 4442 --- [wallet-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-11-28T18:59:15.292+05:30  INFO 4442 --- [wallet-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-28T18:59:15.302+05:30  INFO 4442 --- [wallet-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-28T18:59:15.387+05:30  INFO 4442 --- [wallet-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3cf8a235
+2026-11-28T18:59:15.387+05:30  INFO 4442 --- [wallet-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-28T18:59:15.408+05:30  WARN 4442 --- [wallet-service] [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-28T18:59:15.708+05:30  INFO 4442 --- [wallet-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-28T18:59:15.750+05:30  INFO 4442 --- [wallet-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-28T18:59:15.858+05:30  INFO 4442 --- [wallet-service] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-28T18:59:16.051+05:30  WARN 4442 --- [wallet-service] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-28T18:59:16.283+05:30  INFO 4442 --- [wallet-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-11-28T18:59:16.300+05:30  WARN 4442 --- [wallet-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-11-28T18:59:16.317+05:30  INFO 4442 --- [wallet-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-11-28T18:59:16.348+05:30  INFO 4442 --- [wallet-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-11-28T18:59:16.350+05:30  INFO 4442 --- [wallet-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-11-28T18:59:16.361+05:30  INFO 4442 --- [wallet-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-11-28T18:59:16.361+05:30  INFO 4442 --- [wallet-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-11-28T18:59:16.361+05:30  INFO 4442 --- [wallet-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-11-28T18:59:16.361+05:30  INFO 4442 --- [wallet-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-11-28T18:59:16.361+05:30  INFO 4442 --- [wallet-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-11-28T18:59:16.361+05:30  INFO 4442 --- [wallet-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-11-28T18:59:16.361+05:30  INFO 4442 --- [wallet-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-11-28T18:59:16.552+05:30  INFO 4442 --- [wallet-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-11-28T18:59:16.553+05:30  INFO 4442 --- [wallet-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-11-28T18:59:16.554+05:30  INFO 4442 --- [wallet-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-11-28T18:59:16.555+05:30  INFO 4442 --- [wallet-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1795872556555 with initial instances count: 0
+2026-11-28T18:59:16.557+05:30  INFO 4442 --- [wallet-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application WALLET-SERVICE with eureka with status UP
+2026-11-28T18:59:16.557+05:30  INFO 4442 --- [wallet-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1795872556557, current=UP, previous=STARTING]
+2026-11-28T18:59:16.558+05:30  INFO 4442 --- [wallet-service] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_WALLET-SERVICE/10.142.7.146:wallet-service:9082: registering service...
+2026-11-28T18:59:16.566+05:30  INFO 4442 --- [wallet-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9082 (http) with context path ''
+2026-11-28T18:59:16.567+05:30  INFO 4442 --- [wallet-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 9082
+2026-11-28T18:59:16.581+05:30  INFO 4442 --- [wallet-service] [           main] c.p.wallet.WalletServiceApplication      : Started WalletServiceApplication in 2.379 seconds (process running for 2.631)
+2026-11-28T18:59:16.608+05:30  INFO 4442 --- [wallet-service] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_WALLET-SERVICE/10.142.7.146:wallet-service:9082 - registration status: 204
+2026-11-28T18:59:46.568+05:30  INFO 4442 --- [wallet-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-11-28T18:59:46.568+05:30  INFO 4442 --- [wallet-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-11-28T18:59:46.569+05:30  INFO 4442 --- [wallet-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-11-28T18:59:46.569+05:30  INFO 4442 --- [wallet-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-11-28T18:59:46.569+05:30  INFO 4442 --- [wallet-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-11-28T18:59:46.569+05:30  INFO 4442 --- [wallet-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2026-11-28T18:59:46.569+05:30  INFO 4442 --- [wallet-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-11-28T18:59:46.581+05:30  INFO 4442 --- [wallet-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-11-28T19:00:23.126+05:30  INFO 4442 --- [wallet-service] [nio-9082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-28T19:00:23.126+05:30  INFO 4442 --- [wallet-service] [nio-9082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-28T19:00:23.127+05:30  INFO 4442 --- [wallet-service] [nio-9082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-11-28T19:01:48.536+05:30  INFO 4442 --- [wallet-service] [nio-9082-exec-3] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 106 ms
+2026-11-28T19:02:45.791+05:30  INFO 4442 --- [wallet-service] [io-9082-exec-10] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 54 ms
+2026-11-28T19:04:16.381+05:30  INFO 4442 --- [wallet-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration

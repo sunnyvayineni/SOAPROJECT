@@ -1,0 +1,116 @@
+{
+	"info": {
+		"_postman_id": "payvault-collection-2026",
+		"name": "PayVault Financial Ecosystem",
+		"description": "Ready-to-run Postman collection for PayVault Financial microservices on 9000-series ports.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "1. P2P Transfer - Test 1 (300 INR)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"senderUserId\": 9,\n  \"recipientIdentifier\": \"rahul2@gmail.com\",\n  \"amount\": 300.00,\n  \"idempotencyKey\": \"POSTMAN-RUN-001\",\n  \"description\": \"First Payment Test\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:9080/api/transactions/transfer",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "9080",
+					"path": ["api", "transactions", "transfer"]
+				}
+			}
+		},
+		{
+			"name": "2. P2P Transfer - Test 2 Changed Input (750 INR)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"senderUserId\": 9,\n  \"recipientIdentifier\": \"rahul2@gmail.com\",\n  \"amount\": 750.00,\n  \"idempotencyKey\": \"POSTMAN-RUN-002\",\n  \"description\": \"Second Payment with Changed Amount\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:9080/api/transactions/transfer",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "9080",
+					"path": ["api", "transactions", "transfer"]
+				}
+			}
+		},
+		{
+			"name": "3. Wallet - Instant Bank Deposit (IMPS)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"userId\": 9,\n  \"amount\": 2000.00,\n  \"paymentMode\": \"IMPS\",\n  \"bankName\": \"HDFC Bank\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:9080/api/wallets/bank-deposit",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "9080",
+					"path": ["api", "wallets", "bank-deposit"]
+				}
+			}
+		},
+		{
+			"name": "4. Auth - Login User 1 (Rahul)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"usernameOrEmail\": \"rahul1@gmail.com\",\n  \"password\": \"Password123!\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:9080/api/auth/login",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "9080",
+					"path": ["api", "auth", "login"]
+				}
+			}
+		},
+		{
+			"name": "5. User - Get Profile by ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:9080/api/users/9",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "9080",
+					"path": ["api", "users", "9"]
+				}
+			}
+		}
+	]
+}
